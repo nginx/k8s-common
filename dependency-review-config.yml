@@ -18,5 +18,7 @@ allow-dependencies-licenses:
   - 'pkg:githubactions/fossas/fossa-action'
   - 'pkg:githubactions/opentofu/setup-opentofu'
   - 'pkg:golang/github.com/shoenig/go-m1cpu'
+  - 'pkg:npm/elkjs'
+  - 'pkg:npm/tslib'
   - 'pkg:pypi/pytest-metadata'
 comment-summary-in-pr: on-failure
