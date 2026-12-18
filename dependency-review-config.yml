@@ -21,4 +21,5 @@ allow-dependencies-licenses:
   - 'pkg:npm/elkjs'
   - 'pkg:npm/tslib'
   - 'pkg:pypi/pytest-metadata'
+  - 'pkg:golang/github.com/hashicorp/go-version'
 comment-summary-in-pr: on-failure
